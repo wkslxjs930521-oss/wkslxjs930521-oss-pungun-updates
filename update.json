@@ -1,8 +1,8 @@
 {
-  "version": "0.3.61",
-  "mandatory": false,
-  "title": "풍운객 0.3.61 업데이트",
-  "notes": "업데이트 화면 정리",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.61/Pungun_v0.3.61_UpdateButton_Android.apk",
-  "sha256": "d4f938823a6af1373f290542f1fa267ba1f80a10d5860b652a1f26ea6b047877"
+  "version": "0.3.62",
+  "mandatory": true,
+  "title": "풍운객 0.3.62",
+  "notes": "2~4차 승급 사냥터·승급 재료·둔재 계열 연속공격·파티 금전 보상",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.62/Pungun_v0.3.62_AscensionHunts.apk",
+  "sha256": "c99594470e92fd44a2b3148f2519ff2a99794ffa2b6f16495d5625252e02a988"
 }
