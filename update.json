@@ -1,8 +1,8 @@
 {
-  "version": "0.3.60",
+  "version": "0.3.61",
   "mandatory": false,
-  "title": "풍운객 0.3.60 업데이트",
-  "notes": "앱 시작 업데이트 확인, 변경 내용 표시, APK SHA-256 검증 다운로드",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.60/Pungun_v0.3.60_UpdateChecker_Android.apk",
-  "sha256": "ea4a070c29ddeadcf709d67bc53891befbad2a594505aebebfd29ff6f8ea8141"
+  "title": "풍운객 0.3.61 업데이트",
+  "notes": "업데이트 화면 정리",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.61/Pungun_v0.3.61_UpdateButton_Android.apk",
+  "sha256": "d4f938823a6af1373f290542f1fa267ba1f80a10d5860b652a1f26ea6b047877"
 }
