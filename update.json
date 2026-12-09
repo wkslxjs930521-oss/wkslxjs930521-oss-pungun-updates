@@ -1,8 +1,8 @@
 {
-  "version": "0.3.63",
+  "version": "0.3.64",
   "mandatory": true,
-  "title": "풍운객 0.3.63",
-  "notes": "Android APK 자동 설치 화면 호출 수정",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.63/Pungun_v0.3.63_AndroidInstallerFix.apk",
-  "sha256": "daaf1713b9a0b3ab14dfbf80b75bf2790c16c1e5a3a3fc087b30f2ff1ef5bf04"
+  "title": "풍운객 0.3.64",
+  "notes": "최신 버전 반복 표시 및 APK 설치 대기 문제 수정",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.64/Pungun_v0.3.64_UpdateCheckFix.apk",
+  "sha256": "e74b63cc4125ca4b30d71750c281964a64d3fe7d1e3da4e5c69df71d5c96f371"
 }
