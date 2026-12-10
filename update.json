@@ -1,8 +1,8 @@
 {
-  "version": "0.3.65",
+  "version": "0.3.66",
   "mandatory": true,
-  "title": "풍운객 0.3.65",
-  "notes": "3~4차 승급 재료 던전 표시·경험치 게이지·둔재 기타 탭 수정",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.65/Pungun_v0.3.65_AscensionUiFix.apk",
-  "sha256": "8e885381de435d53b1c217f3bcc33b7d1625dd16c1769a2e99350b66122c78fb"
+  "title": "풍운객 0.3.66",
+  "notes": "1~4차 수련장 명칭 정리·승급 재료/장비 레이드 통일·1~4차 레이드·경험치 게이지 가시성 개선",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.66/Pungun_v0.3.66_RaidHudFix.apk",
+  "sha256": "3a290a1fb80b72440a0ee0c1b95adc59a787f03810eb63588e30660458fb2c24"
 }
