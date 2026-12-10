@@ -1,8 +1,8 @@
 {
-  "version": "0.3.67",
+  "version": "0.3.68",
   "mandatory": true,
-  "title": "풍운객 0.3.67",
-  "notes": "경험치 게이지 직접 표시 수정·둔재 승급 무공을 기타 탭에 표시",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.67/Pungun_v0.3.67_ExpHudSpecialTabFix.apk",
-  "sha256": "8363a02692f838bc5933b8416317c9794db7054a06b9b2eb3cb533d462424727"
+  "title": "풍운객 0.3.68",
+  "notes": "경험치 게이지 대신 동일 크기 숫자 패널 표시",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.68/Pungun_v0.3.68_ExpNumberFix.apk",
+  "sha256": "53605be3b616d4ba3f2e9e22d8aeac4a30d63e5a9cd49f3825768a5defab4298"
 }
