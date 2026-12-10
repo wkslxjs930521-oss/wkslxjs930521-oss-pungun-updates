@@ -1,8 +1,8 @@
 {
-  "version": "0.3.68",
+  "version": "0.3.69",
   "mandatory": true,
-  "title": "풍운객 0.3.68",
-  "notes": "경험치 게이지 대신 동일 크기 숫자 패널 표시",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.68/Pungun_v0.3.68_ExpNumberFix.apk",
-  "sha256": "53605be3b616d4ba3f2e9e22d8aeac4a30d63e5a9cd49f3825768a5defab4298"
+  "title": "풍운객 0.3.69",
+  "notes": "우측 레이드 설명 줄바꿈 및 장비 목록·상세창·공격 슬롯의 장착 외형 표시 수정",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.69/Pungun_v0.3.69_EquipmentVisualFix.apk",
+  "sha256": "2144bbe80671d2ede0f1db48ed382fec8a0c3cc35240bf7152f4ffeb779fc5a1"
 }
