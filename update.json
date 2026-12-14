@@ -1,8 +1,8 @@
 {
-  "version": "0.3.81",
+  "version": "0.3.82",
   "mandatory": true,
-  "title": "풍운객 0.3.81",
-  "notes": "조합 수량 입력 전체 선택, 조합 실행 후 숫자 키보드 자동 숨김, 장비창 나가기 버튼 추가",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.81/Pungun_v0.3.81_AdminExp.apk",
-  "sha256": "fc337722b332eb91f282a6c8c8b3f03e48c3aaf28d9c15af1ca47f9fc08df8e4"
+  "title": "풍운객 0.3.82",
+  "notes": "운영자 전체 아이템 도감 선택 및 생성 연결 수정",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.82/Pungun_v0.3.82_AdminExp.apk",
+  "sha256": "2df968db049328cc3fb4d7ceefb9d9d8ca3a0da146384533db59c5f091902309"
 }
