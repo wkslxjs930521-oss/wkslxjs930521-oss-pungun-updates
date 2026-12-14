@@ -1,8 +1,8 @@
 {
-  "version": "0.3.68",
+  "version": "0.3.81",
   "mandatory": true,
-  "title": "풍운객 0.3.68",
-  "notes": "경험치 게이지 대신 동일 크기 숫자 패널 표시",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.68/Pungun_v0.3.68_ExpNumberFix.apk",
-  "sha256": "53605be3b616d4ba3f2e9e22d8aeac4a30d63e5a9cd49f3825768a5defab4298"
+  "title": "풍운객 0.3.81",
+  "notes": "조합 수량 입력 전체 선택, 조합 실행 후 숫자 키보드 자동 숨김, 장비창 나가기 버튼 추가",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.81/Pungun_v0.3.81_AdminExp.apk",
+  "sha256": "fc337722b332eb91f282a6c8c8b3f03e48c3aaf28d9c15af1ca47f9fc08df8e4"
 }
