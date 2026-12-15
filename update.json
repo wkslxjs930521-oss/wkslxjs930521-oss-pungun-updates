@@ -1,8 +1,8 @@
 {
-  "version": "0.3.82",
+  "version": "0.3.83",
   "mandatory": true,
-  "title": "풍운객 0.3.82",
-  "notes": "운영자 전체 아이템 도감 선택 및 생성 연결 수정",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.82/Pungun_v0.3.82_AdminExp.apk",
-  "sha256": "2df968db049328cc3fb4d7ceefb9d9d8ca3a0da146384533db59c5f091902309"
+  "title": "풍운객 0.3.83",
+  "notes": "도사 회복·승급 재료 면제, 전사 체력비례 전체 범위, 둔재 평타 강화 버프 적용",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.83/Pungun_v0.3.83_AdminExp.apk",
+  "sha256": "dc9b7b47b1721a09bec04d449c233ae77ca1adfa20a7479cb733914fee2467fa"
 }
