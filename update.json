@@ -1,8 +1,8 @@
 {
-  "version": "0.3.83",
+  "version": "0.3.84",
   "mandatory": true,
-  "title": "풍운객 0.3.83",
-  "notes": "도사 회복·승급 재료 면제, 전사 체력비례 전체 범위, 둔재 평타 강화 버프 적용",
-  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.83/Pungun_v0.3.83_AdminExp.apk",
-  "sha256": "dc9b7b47b1721a09bec04d449c233ae77ca1adfa20a7479cb733914fee2467fa"
+  "title": "풍운객 0.3.84",
+  "notes": "둔재 4차 전용 극초·신화무공 4종 추가 · 체력비례 최상급 피해",
+  "apk_url": "https://github.com/wkslxjs930521-oss/wkslxjs930521-oss-pungun-updates/releases/download/v0.3.84/Pungun_v0.3.84_AdminExp.apk",
+  "sha256": "ae355f654c4a0881afbd945ac7002526a2a35d6dd9933a556c2cf98de87adbfc"
 }
